@@ -6,7 +6,7 @@ A single-page Christmas joke site: Coca-Cola-Santa colours (Coke red, cream, gol
 
 ## Editing the jokes
 
-All jokes live in `src/jsx/jokes.js` as `{ question, punchline }` objects. The pager, counter and numbered dots adapt to however many there are (designed for 20–24). The first nineteen are the real ones; the rest are placeholders to be replaced.
+All jokes live in `src/jsx/jokes.js` as `{ question, punchline }` objects. The pager, counter and numbered dots adapt to however many there are (designed for 20–24).
 
 ## Using it
 
