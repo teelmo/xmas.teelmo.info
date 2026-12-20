@@ -18,7 +18,8 @@ const jokes = [
   { question: 'Where does mistletoe go to get famous?', punchline: 'Holly-wood!' },
   { question: 'What do you get when you cross a snowman with a vampire?', punchline: 'Frostbite.' },
   { question: 'What do you get when you cross a Christmas tree with an apple?', punchline: 'A pineapple.' },
-  { question: 'What bear is white and minty?', punchline: 'A Polo bear.' }
+  { question: 'What bear is white and minty?', punchline: 'A Polo bear.' },
+  { question: 'How do you get into a reindeer’s house?', punchline: 'Ring the deer-bell!' }
 ];
 
 export default jokes;
