@@ -19,7 +19,11 @@ const jokes = [
   { question: 'What do you get when you cross a snowman with a vampire?', punchline: 'Frostbite.' },
   { question: 'What do you get when you cross a Christmas tree with an apple?', punchline: 'A pineapple.' },
   { question: 'What bear is white and minty?', punchline: 'A Polo bear.' },
-  { question: 'How do you get into a reindeer’s house?', punchline: 'Ring the deer-bell!' }
+  { question: 'How do you get into a reindeer’s house?', punchline: 'Ring the deer-bell!' },
+  { question: 'What do snowmen eat for breakfast?', punchline: 'Snowflakes.' },
+  { question: 'Where do elves go to vote?', punchline: 'The North Poll!' },
+  { question: 'Who delivers Christmas presents to cats and dogs?', punchline: 'Santa Paws!' },
+  { question: 'Who hides in the bakery at Christmas?', punchline: 'A mince spy.' }
 ];
 
 export default jokes;
